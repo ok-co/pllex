@@ -1,0 +1,56 @@
+{
+  "model": "claude-sonnet-5-5",
+  "budget_usd": 10.0,
+  "spent_usd": 1.392751,
+  "pilot_articles_available": 102,
+  "articles_formalised": 102,
+  "rules": 350,
+  "calls": 41,
+  "tokens": {
+    "input_tokens": 69592,
+    "output_tokens": 124981,
+    "cache_read_input_tokens": 23120,
+    "cache_write_5m_tokens": 578,
+    "cache_write_1h_tokens": 0
+  },
+  "conflicts": [],
+  "exception_cycles": [],
+  "chapters": [
+    [
+      "Dział DRUGI Stosunek pracy",
+      "Rozdział I Przepisy ogólne"
+    ],
+    [
+      "Dział DRUGI Stosunek pracy",
+      "Rozdział II Umowa o pracę"
+    ],
+    [
+      "Dział SZÓSTY Czas pracy",
+      "Rozdział I Przepisy ogólne"
+    ],
+    [
+      "Dział SZÓSTY Czas pracy",
+      "Rozdział II Normy i ogólny wymiar czasu pracy"
+    ],
+    [
+      "Dział SZÓSTY Czas pracy",
+      "Rozdział III Okresy odpoczynku"
+    ],
+    [
+      "Dział SZÓSTY Czas pracy",
+      "Rozdział IV Systemy i rozkłady czasu pracy"
+    ],
+    [
+      "Dział SZÓSTY Czas pracy",
+      "Rozdział V Praca w godzinach nadliczbowych"
+    ],
+    [
+      "Dział SZÓSTY Czas pracy",
+      "Rozdział VI Praca w porze nocnej"
+    ],
+    [
+      "Dział SZÓSTY Czas pracy",
+      "Rozdział VII Praca w niedziele i święta"
+    ]
+  ]
+}

@@ -1,0 +1,518 @@
+{
+  "acts_parsed": 17058,
+  "units": {
+    "rozdzial": 6144,
+    "art": 74957,
+    "ust": 149160,
+    "pkt": 233381,
+    "par": 76283,
+    "lit": 84199,
+    "oddzial": 427,
+    "dzial": 742,
+    "ksiega": 17,
+    "czesc": 80,
+    "tir": 1,
+    "tytul": 219,
+    "preamble": 11
+  },
+  "units_total": 625621,
+  "references": 522442,
+  "by_status": {
+    "resolved": 263914,
+    "unresolved": 102070,
+    "dangling": 156458
+  },
+  "resolved_share": 0.5051546391752577,
+  "reasons": {
+    "relative": 168825,
+    "missing_unit": 154861,
+    "intra": 83707,
+    "relative_not_in_this_unit": 54356,
+    "act_not_in_catalog": 43086,
+    "alias": 8441,
+    "external_instrument": 4627,
+    "act": 2941,
+    "repealed_unit": 1597,
+    "bad_date": 1
+  },
+  "top_unresolved_patterns": [
+    {
+      "pattern": "missing_unit",
+      "count": 154861
+    },
+    {
+      "pattern": "relative_not_in_this_unit",
+      "count": 54356
+    },
+    {
+      "pattern": "act_not_in_catalog: art. N",
+      "count": 17878
+    },
+    {
+      "pattern": "act_not_in_catalog: art. N ust. N",
+      "count": 13356
+    },
+    {
+      "pattern": "external_instrument",
+      "count": 4627
+    },
+    {
+      "pattern": "act_not_in_catalog: art. N ust. N pkt N",
+      "count": 4032
+    },
+    {
+      "pattern": "act_not_in_catalog: art. N pkt N",
+      "count": 3030
+    },
+    {
+      "pattern": "repealed_unit",
+      "count": 1597
+    },
+    {
+      "pattern": "act_not_in_catalog: art. N-N",
+      "count": 1277
+    },
+    {
+      "pattern": "act_not_in_catalog: art. N § N",
+      "count": 705
+    },
+    {
+      "pattern": "act_not_in_catalog: art. N ust. Na",
+      "count": 461
+    },
+    {
+      "pattern": "act_not_in_catalog: art. N ust. N pkt N-N",
+      "count": 253
+    },
+    {
+      "pattern": "act_not_in_catalog: art. N ust. N-N",
+      "count": 221
+    },
+    {
+      "pattern": "act_not_in_catalog: art. N § N pkt N",
+      "count": 193
+    },
+    {
+      "pattern": "act_not_in_catalog: art. N pkt Na",
+      "count": 141
+    },
+    {
+      "pattern": "act_not_in_catalog: art. N pkt N-N",
+      "count": 140
+    },
+    {
+      "pattern": "act_not_in_catalog: art. N ust. N pkt Na",
+      "count": 130
+    },
+    {
+      "pattern": "act_not_in_catalog: art. N ust. Nb",
+      "count": 117
+    },
+    {
+      "pattern": "act_not_in_catalog: art. N[N] ust. N",
+      "count": 106
+    },
+    {
+      "pattern": "act_not_in_catalog: art. N-Na",
+      "count": 99
+    },
+    {
+      "pattern": "act_not_in_catalog: art. N[N]",
+      "count": 92
+    },
+    {
+      "pattern": "act_not_in_catalog: art. Ni ust. N",
+      "count": 55
+    },
+    {
+      "pattern": "act_not_in_catalog: art. N ust. Na pkt N",
+      "count": 50
+    },
+    {
+      "pattern": "act_not_in_catalog: art. N ust. Nc",
+      "count": 49
+    },
+    {
+      "pattern": "act_not_in_catalog: art. N ust. Ne",
+      "count": 41
+    }
+  ],
+  "dangling_examples": [
+    {
+      "source_id": "pl:rozporzadzenie/1975/191/ust/1~3",
+      "source_eli": "rozporzadzenie/1975/191",
+      "raw": "art. 124 § 2",
+      "target_eli": "rozporzadzenie/1975/191",
+      "how": "intra",
+      "article": "124",
+      "par": "2",
+      "ust": null,
+      "pkt": null,
+      "lit": null,
+      "target_id": null,
+      "status": "dangling",
+      "reason": "missing_unit"
+    },
+    {
+      "source_id": "pl:rozporzadzenie/1984/233/ust/2/par/6",
+      "source_eli": "rozporzadzenie/1984/233",
+      "raw": "art. 79",
+      "target_eli": "ustawa/1974/141",
+      "how": "alias",
+      "article": "79",
+      "par": null,
+      "ust": null,
+      "pkt": null,
+      "lit": null,
+      "target_id": "pl:ustawa/1974/141/dzial/TRZECI/rozdzial/Ia/art/79",
+      "status": "dangling",
+      "reason": "repealed_unit"
+    },
+    {
+      "source_id": "pl:rozporzadzenie/1992/446/par/2",
+      "source_eli": "rozporzadzenie/1992/446",
+      "raw": "art. 10",
+      "target_eli": "rozporzadzenie/1992/446",
+      "how": "intra",
+      "article": "10",
+      "par": null,
+      "ust": null,
+      "pkt": null,
+      "lit": null,
+      "target_id": null,
+      "status": "dangling",
+      "reason": "missing_unit"
+    },
+    {
+      "source_id": "pl:rozporzadzenie/1993/263/par/2",
+      "source_eli": "rozporzadzenie/1993/263",
+      "raw": "art. 10",
+      "target_eli": "rozporzadzenie/1993/263",
+      "how": "intra",
+      "article": "10",
+      "par": null,
+      "ust": null,
+      "pkt": null,
+      "lit": null,
+      "target_id": null,
+      "status": "dangling",
+      "reason": "missing_unit"
+    },
+    {
+      "source_id": "pl:rozporzadzenie/1995/583/par/2",
+      "source_eli": "rozporzadzenie/1995/583",
+      "raw": "art. 10",
+      "target_eli": "rozporzadzenie/1995/583",
+      "how": "intra",
+      "article": "10",
+      "par": null,
+      "ust": null,
+      "pkt": null,
+      "lit": null,
+      "target_id": null,
+      "status": "dangling",
+      "reason": "missing_unit"
+    },
+    {
+      "source_id": "pl:rozporzadzenie/1995/66/par/2",
+      "source_eli": "rozporzadzenie/1995/66",
+      "raw": "art. 10",
+      "target_eli": "rozporzadzenie/1995/66",
+      "how": "intra",
+      "article": "10",
+      "par": null,
+      "ust": null,
+      "pkt": null,
+      "lit": null,
+      "target_id": null,
+      "status": "dangling",
+      "reason": "missing_unit"
+    },
+    {
+      "source_id": "pl:rozporzadzenie/1996/278/rozdzial/5/par/24",
+      "source_eli": "rozporzadzenie/1996/278",
+      "raw": "art. 191 § 3",
+      "target_eli": "rozporzadzenie/1996/278",
+      "how": "intra",
+      "article": "191",
+      "par": "3",
+      "ust": null,
+      "pkt": null,
+      "lit": null,
+      "target_id": null,
+      "status": "dangling",
+      "reason": "missing_unit"
+    },
+    {
+      "source_id": "pl:rozporzadzenie/1996/289/par/1/pkt/3",
+      "source_eli": "rozporzadzenie/1996/289",
+      "raw": "art. 70 § 2",
+      "target_eli": "rozporzadzenie/1996/289",
+      "how": "intra",
+      "article": "70",
+      "par": "2",
+      "ust": null,
+      "pkt": null,
+      "lit": null,
+      "target_id": null,
+      "status": "dangling",
+      "reason": "missing_unit"
+    },
+    {
+      "source_id": "pl:rozporzadzenie/1996/289/ust/1/pkt/2",
+      "source_eli": "rozporzadzenie/1996/289",
+      "raw": "art. 47[1]",
+      "target_eli": "rozporzadzenie/1996/289",
+      "how": "intra",
+      "article": "47^1",
+      "par": null,
+      "ust": null,
+      "pkt": null,
+      "lit": null,
+      "target_id": null,
+      "status": "dangling",
+      "reason": "missing_unit"
+    },
+    {
+      "source_id": "pl:rozporzadzenie/1998/1167/ust/3/pkt/1",
+      "source_eli": "rozporzadzenie/1998/1167",
+      "raw": "art. 75 ust. 1 pkt 2",
+      "target_eli": "rozporzadzenie/1998/1167",
+      "how": "intra",
+      "article": "75",
+      "par": null,
+      "ust": "1",
+      "pkt": "2",
+      "lit": null,
+      "target_id": null,
+      "status": "dangling",
+      "reason": "missing_unit"
+    },
+    {
+      "source_id": "pl:rozporzadzenie/1998/1167/ust/3/pkt/2",
+      "source_eli": "rozporzadzenie/1998/1167",
+      "raw": "art. 75 ust. 1 pkt 3",
+      "target_eli": "rozporzadzenie/1998/1167",
+      "how": "intra",
+      "article": "75",
+      "par": null,
+      "ust": "1",
+      "pkt": "3",
+      "lit": null,
+      "target_id": null,
+      "status": "dangling",
+      "reason": "missing_unit"
+    },
+    {
+      "source_id": "pl:rozporzadzenie/1998/352/ust/1~5",
+      "source_eli": "rozporzadzenie/1998/352",
+      "raw": "art. 7 ust. 5",
+      "target_eli": "rozporzadzenie/1998/352",
+      "how": "intra",
+      "article": "7",
+      "par": null,
+      "ust": "5",
+      "pkt": null,
+      "lit": null,
+      "target_id": null,
+      "status": "dangling",
+      "reason": "missing_unit"
+    },
+    {
+      "source_id": "pl:rozporzadzenie/2001/1783/ust/2~2",
+      "source_eli": "rozporzadzenie/2001/1783",
+      "raw": "art. 9 ust. 3a",
+      "target_eli": "rozporzadzenie/2001/1783",
+      "how": "intra",
+      "article": "9",
+      "par": null,
+      "ust": "3a",
+      "pkt": null,
+      "lit": null,
+      "target_id": null,
+      "status": "dangling",
+      "reason": "missing_unit"
+    },
+    {
+      "source_id": "pl:rozporzadzenie/2001/1783/ust/2/par/5~4",
+      "source_eli": "rozporzadzenie/2001/1783",
+      "raw": "art. 9 ust. 3a",
+      "target_eli": "rozporzadzenie/2001/1783",
+      "how": "intra",
+      "article": "9",
+      "par": null,
+      "ust": "3a",
+      "pkt": null,
+      "lit": null,
+      "target_id": null,
+      "status": "dangling",
+      "reason": "missing_unit"
+    },
+    {
+      "source_id": "pl:rozporzadzenie/2001/1783/ust/3/par/7",
+      "source_eli": "rozporzadzenie/2001/1783",
+      "raw": "art. 10 ust. 1",
+      "target_eli": "rozporzadzenie/2001/1783",
+      "how": "intra",
+      "article": "10",
+      "par": null,
+      "ust": "1",
+      "pkt": null,
+      "lit": null,
+      "target_id": null,
+      "status": "dangling",
+      "reason": "missing_unit"
+    },
+    {
+      "source_id": "pl:rozporzadzenie/2001/1783/ust/4",
+      "source_eli": "rozporzadzenie/2001/1783",
+      "raw": "art. 14 ust. 3",
+      "target_eli": "rozporzadzenie/2001/1783",
+      "how": "intra",
+      "article": "14",
+      "par": null,
+      "ust": "3",
+      "pkt": null,
+      "lit": null,
+      "target_id": null,
+      "status": "dangling",
+      "reason": "missing_unit"
+    },
+    {
+      "source_id": "pl:rozporzadzenie/2001/1783/ust/2~8",
+      "source_eli": "rozporzadzenie/2001/1783",
+      "raw": "art. 10 ust. 1",
+      "target_eli": "rozporzadzenie/2001/1783",
+      "how": "intra",
+      "article": "10",
+      "par": null,
+      "ust": "1",
+      "pkt": null,
+      "lit": null,
+      "target_id": null,
+      "status": "dangling",
+      "reason": "missing_unit"
+    },
+    {
+      "source_id": "pl:rozporzadzenie/2001/737/ust/3",
+      "source_eli": "rozporzadzenie/2001/737",
+      "raw": "art. 30",
+      "target_eli": "rozporzadzenie/2001/737",
+      "how": "intra",
+      "article": "30",
+      "par": null,
+      "ust": null,
+      "pkt": null,
+      "lit": null,
+      "target_id": null,
+      "status": "dangling",
+      "reason": "missing_unit"
+    },
+    {
+      "source_id": "pl:rozporzadzenie/2001/737/ust/1~3",
+      "source_eli": "rozporzadzenie/2001/737",
+      "raw": "art. 64 ust. 1",
+      "target_eli": "rozporzadzenie/2001/737",
+      "how": "intra",
+      "article": "64",
+      "par": null,
+      "ust": "1",
+      "pkt": null,
+      "lit": null,
+      "target_id": null,
+      "status": "dangling",
+      "reason": "missing_unit"
+    },
+    {
+      "source_id": "pl:rozporzadzenie/2001/737/ust/2/pkt/1~2",
+      "source_eli": "rozporzadzenie/2001/737",
+      "raw": "art. 64 ust. 2a",
+      "target_eli": "rozporzadzenie/2001/737",
+      "how": "intra",
+      "article": "64",
+      "par": null,
+      "ust": "2a",
+      "pkt": null,
+      "lit": null,
+      "target_id": null,
+      "status": "dangling",
+      "reason": "missing_unit"
+    },
+    {
+      "source_id": "pl:rozporzadzenie/2001/737/ust/2/pkt/2~2",
+      "source_eli": "rozporzadzenie/2001/737",
+      "raw": "art. 64 ust. 3",
+      "target_eli": "rozporzadzenie/2001/737",
+      "how": "intra",
+      "article": "64",
+      "par": null,
+      "ust": "3",
+      "pkt": null,
+      "lit": null,
+      "target_id": null,
+      "status": "dangling",
+      "reason": "missing_unit"
+    },
+    {
+      "source_id": "pl:rozporzadzenie/2001/943/ust/1/pkt/2",
+      "source_eli": "rozporzadzenie/2001/943",
+      "raw": "art. 4 ust. 3",
+      "target_eli": "rozporzadzenie/2001/943",
+      "how": "intra",
+      "article": "4",
+      "par": null,
+      "ust": "3",
+      "pkt": null,
+      "lit": null,
+      "target_id": null,
+      "status": "dangling",
+      "reason": "missing_unit"
+    },
+    {
+      "source_id": "pl:rozporzadzenie/2001/943/ust/1/pkt/7",
+      "source_eli": "rozporzadzenie/2001/943",
+      "raw": "art. 4",
+      "target_eli": "rozporzadzenie/2001/943",
+      "how": "intra",
+      "article": "4",
+      "par": null,
+      "ust": null,
+      "pkt": null,
+      "lit": null,
+      "target_id": null,
+      "status": "dangling",
+      "reason": "missing_unit"
+    },
+    {
+      "source_id": "pl:rozporzadzenie/2001/943/ust/2/pkt/3",
+      "source_eli": "rozporzadzenie/2001/943",
+      "raw": "art. 4",
+      "target_eli": "rozporzadzenie/2001/943",
+      "how": "intra",
+      "article": "4",
+      "par": null,
+      "ust": null,
+      "pkt": null,
+      "lit": null,
+      "target_id": null,
+      "status": "dangling",
+      "reason": "missing_unit"
+    },
+    {
+      "source_id": "pl:rozporzadzenie/2001/944/ust/1/pkt/2",
+      "source_eli": "rozporzadzenie/2001/944",
+      "raw": "art. 3 ust. 3",
+      "target_eli": "rozporzadzenie/2001/944",
+      "how": "intra",
+      "article": "3",
+      "par": null,
+      "ust": "3",
+      "pkt": null,
+      "lit": null,
+      "target_id": null,
+      "status": "dangling",
+      "reason": "missing_unit"
+    }
+  ],
+  "dangling_note": "Dangling means the cited act is in the parsed corpus and the cited unit is missing or marked repealed. Some of these are parser errors."
+}

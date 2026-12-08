@@ -1,0 +1,3 @@
+✔ [6/10] Built PlLex.Generated.Kp (1.8s)
+✔ [8/10] Built PlLex (179ms)
+Build completed successfully (10 jobs).

@@ -1,0 +1,10 @@
+quotes verbatim in own article 346 / 350
+ BAD kp-22_1c-2-9 'Wprowadzenie kontroli trzeźwości, grupę lub grupy pracowników objętych kontrolą trzeźwości i sposób przeprowadzania kont'
+ BAD kp-29_4-3-1 'Przyczyny uzasadniającej wypowiedzenie umowy o pracę lub jej rozwiązanie bez wypowiedzenia przez pracodawcę ... nie może'
+ BAD kp-29_4-3-3 'może, w terminie 7 dni od dnia złożenia oświadczenia woli pracodawcy o rozwiązaniu umowy o pracę na okres próbny za wypo'
+ BAD kp-55-1-5 'Rozwiązanie umowy o pracę z przyczyn określonych w § 1 i 1[1] pociąga za sobą skutki, jakie przepisy prawa wiążą z rozwi'
+citations 447 exceptions 49
+rules with conditions 262 deadlines 71
+articles w/o rules []
+rules/article min/max 1 12
+total article chars 94675

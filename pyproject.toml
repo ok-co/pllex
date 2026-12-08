@@ -1,0 +1,14 @@
+[project]
+name = "pllex"
+version = "0.1.0"
+description = "Corpus, reference graph, and Lean formalisation of Polish law"
+requires-python = ">=3.11"
+readme = "README.md"
+dependencies = ["tiktoken>=0.7"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

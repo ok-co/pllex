@@ -1,0 +1,5 @@
+{
+  "conflicts": [],
+  "exception_cycles": [],
+  "rules": 350
+}

@@ -1,0 +1,6 @@
+name = "PlLex"
+version = "0.1.0"
+defaultTargets = ["PlLex"]
+
+[[lean_lib]]
+name = "PlLex"

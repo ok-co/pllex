@@ -1,0 +1,75 @@
+pilot articles 102 pending 102 spent $0.0000
+call articles ['22', '22^1', '22^1a']
+  tokens in=2245 out=4068 cache_read=0 cache_write=578 usd=0.0466 total=0.0466
+call articles ['22^1b', '22^1c', '22^1d']
+  tokens in=4042 out=7411 cache_read=578 cache_write=0 usd=0.0823 total=0.1289
+call articles ['22^1e', '22^1f', '22^1g']
+  tokens in=2078 out=2624 cache_read=578 cache_write=0 usd=0.0305 total=0.1593
+call articles ['22^1h', '22^2', '22^3']
+  tokens in=2065 out=4411 cache_read=578 cache_write=0 usd=0.0483 total=0.2076
+call articles ['23^1', '23^1a', '23^2']
+  tokens in=2082 out=3870 cache_read=578 cache_write=0 usd=0.0429 total=0.2505
+call articles ['25', '25^1', '26']
+  tokens in=1876 out=3578 cache_read=578 cache_write=0 usd=0.0396 total=0.2901
+call articles ['26^1', '29', '29^1']
+  tokens in=4003 out=4256 cache_read=578 cache_write=0 usd=0.0506 total=0.3408
+call articles ['29^2', '29^3', '29^4']
+  tokens in=2170 out=2621 cache_read=578 cache_write=0 usd=0.0306 total=0.3714
+call articles ['30', '32', '34']
+  tokens in=1149 out=2211 cache_read=578 cache_write=0 usd=0.0245 total=0.4282
+call articles ['36', '36^1', '36^2']
+  tokens in=1384 out=2854 cache_read=578 cache_write=0 usd=0.0314 total=0.4596
+call articles ['37', '38', '39']
+  tokens in=993 out=2221 cache_read=578 cache_write=0 usd=0.0243 total=0.4838
+call articles ['40', '41', '41^1']
+  tokens in=607 out=1194 cache_read=578 cache_write=0 usd=0.0132 total=0.4970
+call articles ['42', '43', '44']
+  tokens in=1138 out=2590 cache_read=578 cache_write=0 usd=0.0282 total=0.5253
+call articles ['45', '47', '47^1']
+  tokens in=1554 out=2430 cache_read=578 cache_write=0 usd=0.0275 total=0.5527
+call articles ['48', '49', '50']
+  tokens in=879 out=1664 cache_read=578 cache_write=0 usd=0.0185 total=0.6301
+call articles ['51', '52', '53']
+  tokens in=1828 out=4043 cache_read=578 cache_write=0 usd=0.0441 total=0.6742
+call articles ['55', '56', '57']
+  tokens in=1447 out=2980 cache_read=578 cache_write=0 usd=0.0328 total=0.7070
+call articles ['58', '59', '60']
+  tokens in=775 out=1889 cache_read=578 cache_write=0 usd=0.0205 total=0.7275
+call articles ['61', '61^1', '61^2']
+  tokens in=667 out=1552 cache_read=578 cache_write=0 usd=0.0169 total=0.7444
+call articles ['63', '63^1', '63^2']
+  tokens in=2654 out=4045 cache_read=578 cache_write=0 usd=0.0458 total=0.7902
+call articles ['66', '67', '128']
+  tokens in=1224 out=2312 cache_read=578 cache_write=0 usd=0.0256 total=0.8598
+call articles ['129', '130', '131']
+  tokens in=1806 out=2784 cache_read=578 cache_write=0 usd=0.0315 total=0.8913
+call articles ['132', '133', '134']
+  tokens in=1195 out=2864 cache_read=578 cache_write=0 usd=0.0311 total=0.9577
+call articles ['135', '136', '137']
+  tokens in=1160 out=2519 cache_read=578 cache_write=0 usd=0.0276 total=0.9853
+call articles ['138', '139', '140']
+  tokens in=1776 out=3629 cache_read=578 cache_write=0 usd=0.0399 total=1.0252
+call articles ['140^1', '141', '142']
+  tokens in=924 out=1885 cache_read=578 cache_write=0 usd=0.0208 total=1.0459
+call articles ['142^1', '143', '144']
+  tokens in=1462 out=2203 cache_read=578 cache_write=0 usd=0.0250 total=1.0709
+call articles ['145', '146', '147']
+  tokens in=828 out=1592 cache_read=578 cache_write=0 usd=0.0176 total=1.0886
+call articles ['148', '148^1', '149']
+  tokens in=1457 out=2985 cache_read=578 cache_write=0 usd=0.0328 total=1.1214
+call articles ['150', '151', '151^1']
+  tokens in=2965 out=5786 cache_read=578 cache_write=0 usd=0.0638 total=1.2204
+call articles ['151^10', '151^11', '151^12']
+  tokens in=1839 out=2438 cache_read=578 cache_write=0 usd=0.0281 total=1.2485
+call articles ['151^2', '151^3', '151^4']
+  tokens in=1114 out=2195 cache_read=578 cache_write=0 usd=0.0242 total=1.3019
+call articles ['151^5', '151^6', '151^7']
+  tokens in=1802 out=2931 cache_read=578 cache_write=0 usd=0.0330 total=1.3349
+call articles ['151^8', '151^9', '151^9b']
+  tokens in=839 out=1446 cache_read=578 cache_write=0 usd=0.0162 total=1.3928
+{
+  "spent_usd": 1.392751,
+  "articles_formalised": 102,
+  "rules": 350,
+  "pilot_articles_available": 102
+}
